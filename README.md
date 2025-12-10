@@ -2,6 +2,16 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Design Decisions
+
+This project was built with clarity, scalability, and maintainability in mind. Key decisions include:
+
+1. Component-Based Architecture
+2. Controlled Components for Forms
+3. Client-Side Filtering with Mock API
+4. Clean & Responsive UI
+5. Code Maintainability
+
 ## Available Scripts
 
 In the project directory, you can run:
